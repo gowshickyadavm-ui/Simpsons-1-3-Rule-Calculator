@@ -1,0 +1,36 @@
+body{
+font-family: Arial;
+text-align: center;
+margin-top: 80px;
+background-color: #f2f2f2;
+}
+
+h1{
+color: darkblue;
+}
+
+input{
+padding:10px;
+margin:8px;
+width:150px;
+border-radius:5px;
+border:1px solid gray;
+}
+
+button{
+padding:10px 20px;
+background-color:blue;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background-color:darkblue;
+}
+
+#result{
+margin-top:20px;
+color:green;
+}
